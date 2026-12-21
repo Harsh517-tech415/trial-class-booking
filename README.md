@@ -82,11 +82,12 @@ To run the tests:
 cd server && npm test
 ```
 
-## Known gaps
+## Assumptions and decisions
 
-- **Join links are sent instantly on booking,** not 10 minutes before class as the brief asks. I chose this to keep the scope small.
-- **Class lists aren't built.** Parents and mentors can't yet see a list of their booked classes.
-- **Class length is 45 minutes,** an assumption. Codeyoung's booking page says one hour, and I went with the blog's figure.
+- **Join links are sent when a booking is made,** not 10 minutes before class. This keeps the first version small.
+- **Class lists for parents and mentors are out of scope** for this version.
+- **Classes last 45 minutes.** This is an assumption, based on Codeyoung's blog. Their booking page says one hour.
+- **Email is sent through Resend** once an API key is set. Resend's test mode only delivers to the account owner's address.
 
 ## Documents
 

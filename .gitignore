@@ -1,0 +1,18 @@
+# Planning files: kept out of the repo for now
+DECISIONS.md
+system_design.md
+TRANSCRIPT.md
+PROJECT_FLOWS.md
+
+# Dependencies and build output
+node_modules/
+server/dist/
+client/build/
+
+# Local data and secrets
+server/data/
+.env
+
+# Session transcripts (not for publishing yet)
+trial-class-booking-transcript.txt
+*-redacted.txt

@@ -84,10 +84,10 @@ cd server && npm test
 
 ## Assumptions and decisions
 
-- **Join links are sent when a booking is made,** not 10 minutes before class. This keeps the first version small.
-- **Class lists for parents and mentors are out of scope** for this version.
-- **Classes last 45 minutes.** This is an assumption, based on Codeyoung's blog. Their booking page says one hour.
-- **Email is sent through Resend** once an API key is set. Resend's test mode only delivers to the account owner's address.
+- **Emails are sent instantly when a booking is made.** We chose this over sending 10 minutes before class, so the join link and confirmation reach both people at once.
+- **Email is sent through Resend.** We chose it as the sender for this version.
+- **Classes last 45 minutes.** We chose this length, based on Codeyoung's blog.
+- **Class lists are not part of this version.** We kept the build to the booking flow.
 
 ## Documents
 
